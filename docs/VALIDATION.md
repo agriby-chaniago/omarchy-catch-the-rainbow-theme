@@ -4,11 +4,11 @@ The initial public beta targets the installed Omarchy 4.0.6-1 API, Hyprland 0.56
 
 ## Standard theme
 
-`python3 tools/check_theme.py` validates the light palette, shell fragment syntax, native install boundary, 16:9 preview and original artwork hash.
+Validation utilities and CI are maintained in the separate [Catch the Rainbow tools repository](https://github.com/agriby-chaniago/omarchy-catch-the-rainbow-tools). From that checkout, `python3 tools/check_theme.py /path/to/omarchy-catch-the-rainbow-theme` validates the light palette, shell fragment syntax, code-free distribution boundary, 16:9 preview and published wallpaper hash.
 
-`python3 tools/test_native_install.py` runs the actual `omarchy theme install` command against the public repository URL, with a new temporary home, separate state/config/cache directories and headless mode. It checks native generation of terminal/editor/compositor configuration, all shell override values, the selected wallpaper, and that no custom plugins or hooks are installed. It does not change the active desktop.
+From the tools checkout, `python3 tools/test_native_install.py` runs the actual `omarchy theme install` command against the public repository URL, with a new temporary home, separate state/config/cache directories and headless mode. It checks native generation of terminal/editor/compositor configuration, all shell override values, the published WebP wallpaper, and that no custom plugins or hooks are installed. It does not change the active desktop.
 
-The preview shows a real isolated Hyprland compositor running the native Omarchy shell, Kitty and VS Code with example content. It uses the standard repository theme and its own clean editor profile. The selected wallpaper is unchanged. No personal application windows, notifications or cursor are included.
+The preview shows a real isolated Hyprland compositor running the native Omarchy shell, Kitty and VS Code with example content. It uses the standard repository theme and its own clean editor profile. The current wallpaper preserves the selected artwork's dimensions and composition in WebP encoding. No personal application windows, notifications or cursor are included.
 
 ## Optional full bundle
 
@@ -24,4 +24,6 @@ No reboot, interactive lock/unlock, OS upgrade, or cross-version plugin update i
 
 ## Recorded results
 
-The [native URL install report](native-install.json) records the public GitHub commit tested, all 93 shell override values, generated configs and the wallpaper hash check. The [full-bundle archive report](full-bundle-verification.json) records the published archive checksum, extracted CLI install/restore result, and the byte-identical cursor rebuild.
+The [historical native URL install report](native-install.json) records the initial beta commit tested on Omarchy 4.0.6-1, all 93 shell override values, generated configs and the original wallpaper hash check. The [full-bundle archive report](full-bundle-verification.json) records the published archive checksum, extracted CLI install/restore result, and the byte-identical cursor rebuild.
+
+Current standard-theme validation reports are maintained in the [tools repository](https://github.com/agriby-chaniago/omarchy-catch-the-rainbow-tools/tree/main/reports). A headless native-install result verifies installation and config generation on its recorded Omarchy version; it does not establish full interactive desktop or optional-bundle compatibility on that version.

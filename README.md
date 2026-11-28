@@ -40,10 +40,12 @@ Please include your Omarchy version, whether you installed the standard theme or
 
 This project is maintained on a best-effort basis. [Validation notes](docs/VALIDATION.md) describe what was checked and the limits of those checks.
 
+Validation utilities and their CI workflow live in the separate [Catch the Rainbow tools repository](https://github.com/agriby-chaniago/omarchy-catch-the-rainbow-tools). The installable theme contains configuration, artwork and documentation.
+
 ## Credits
 
 Created for and maintained by [Agriby D. Chaniago](https://github.com/agriby-chaniago). The theme was developed iteratively with AI assistance and personal visual feedback.
 
-Blackmore and Catch the Rainbow are from *JoJo's Bizarre Adventure: Steel Ball Run* by Hirohiko Araki. The wallpaper is AI-generated fan artwork supplied and selected by the theme author. The original selected image is retained. This community theme is not affiliated with the original creators or the Omarchy project.
+Blackmore and Catch the Rainbow are from *JoJo's Bizarre Adventure: Steel Ball Run* by Hirohiko Araki. The wallpaper is AI-generated fan artwork supplied and selected by the theme author, distributed as a metadata-free WebP at its original dimensions. The source and published image hashes are recorded in [CREDITS.md](CREDITS.md). This community theme is not affiliated with the original creators or the Omarchy project.
 
-Original theme configuration and tooling are available under the [MIT license](LICENSE). Artwork and optional third-party components have separate notices in [CREDITS.md](CREDITS.md).
+Original theme configuration and documentation are available under the [MIT license](LICENSE). Artwork and optional third-party components have separate notices in [CREDITS.md](CREDITS.md).
